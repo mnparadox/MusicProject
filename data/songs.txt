@@ -1,0 +1,10 @@
+Bohemian Rhapsody|Queen|/music/bohemian_rhapsody.mp3|354
+Hotel California|Eagles|/music/hotel_california.mp3|391
+Stairway to Heaven|Led Zeppelin|/music/stairway_to_heaven.mp3|482
+Imagine|John Lennon|/music/imagine.mp3|187
+Smells Like Teen Spirit|Nirvana|/music/teen_spirit.mp3|301
+Yesterday|The Beatles|/music/yesterday.mp3|125
+Purple Haze|Jimi Hendrix|/music/purple_haze.mp3|170
+Like a Rolling Stone|Bob Dylan|/music/rolling_stone.mp3|369
+What's Going On|Marvin Gaye|/music/whats_going_on.mp3|235
+Superstition|Stevie Wonder|/music/superstition.mp3|245

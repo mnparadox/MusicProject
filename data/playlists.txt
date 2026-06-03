@@ -1,0 +1,3 @@
+MANUAL|Classic Rock Favorites|/music/bohemian_rhapsody.mp3;/music/hotel_california.mp3;/music/stairway_to_heaven.mp3
+SMART|Beatles & Lennon|artist|lennon
+SMART|Songs with Rolling|title|rolling
